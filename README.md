@@ -1,9 +1,9 @@
 # DSA Activity-Based Assignment (ABA): C Problems
 
+- **College:** BIET, Davangere (VTU Autonomous)
 - **Course:** Data Structures and Applications (BCSPCC313)
 - **Semester:** III Sem, Computer Science and Engineering
 - **Section:** C
-- **College:** BIET, Davangere (VTU Autonomous)
 - **Course Coordinator:** Mrs. Sushma S G
 
 ## Team Members
